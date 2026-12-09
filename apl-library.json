@@ -1,20 +1,20 @@
 {
-  "name": "opensearch_logger",
-  "package": "opensearch-logger",
-  "version": "1.0.0",
-  "title": "مكتبة opensearch_logger — مكتبة opensearch_logger للغة APL للغة APL",
-  "description": "مكتبة opensearch_logger للغة APL. كلمات عربية للغة APL تلف حزمة opensearch_logger.",
-  "entry": "opensearch_logger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opensearch-logger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opensearch_logger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opensearch_logger"
+ "name": "opensearch_logger",
+ "package": "opensearch-logger",
+ "version": "1.0.0",
+ "title": "مكتبة opensearch_logger للغة APL",
+ "description": "مكتبة opensearch_logger للغة APL. كلمات عربية للغة APL تلف حزمة opensearch_logger.",
+ "entry": "opensearch_logger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opensearch-logger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opensearch_logger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opensearch_logger"
 }
